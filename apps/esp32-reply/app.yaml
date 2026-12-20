@@ -1,0 +1,6 @@
+name: ESP32 Japanese Reply
+icon: 💬
+description: Generate a local Japanese reply to speech transcribed from the ESP32 microphone.
+bricks:
+  - arduino:llm:
+      model: llamacpp:gemma-4-E4B_q4_0-it

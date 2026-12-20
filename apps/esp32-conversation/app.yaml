@@ -1,0 +1,8 @@
+name: ESP32 Japanese Conversation
+icon: 🗣️
+description: Persistent Japanese speech recognition and conversation using Whisper and Gemma.
+bricks:
+  - arduino:asr:
+      model: whisper-small-quantized
+  - arduino:llm:
+      model: llamacpp:gemma-4-E4B_q4_0-it

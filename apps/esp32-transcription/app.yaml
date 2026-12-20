@@ -1,0 +1,6 @@
+name: ESP32 Japanese Transcription
+icon: 🗣️
+description: Transcribe an ESP32 recording locally in Japanese using Arduino's ASR brick.
+bricks:
+  - arduino:asr:
+      model: whisper-small-quantized

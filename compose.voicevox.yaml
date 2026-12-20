@@ -1,0 +1,10 @@
+name: robot-voicevox
+services:
+  voicevox:
+    image: voicevox/voicevox_engine:cpu-arm64-0.26.2
+    platform: linux/arm64
+    ports:
+      - "127.0.0.1:50021:50021"
+    environment:
+      VV_HOST: "0.0.0.0"
+      VV_CPU_NUM_THREADS: "4"
